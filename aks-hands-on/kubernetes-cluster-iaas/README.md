@@ -182,12 +182,15 @@ Cilium additionally installs its checksum-verified CLI. A conflicting existing C
 ```
 
 Validation checks Ubuntu 24.04, disabled swap, forwarding, containerd and kubelet,
-systemd cgroups, CRI, matching Kubernetes binaries and node versions, exact cluster
-membership, Ready/schedulable nodes, all control-plane components, healthy system
-Pods, kube-proxy, CoreDNS, the selected CNI, and Helm version/API access. Temporary
-DaemonSet Pods run on every node including the control plane and exercise DNS,
-ClusterIP Services and all Pod-to-Pod paths. The validation namespace is removed
-afterward. Cluster verification retries up to three times and fails explicitly.
+systemd cgroups, CRI, matching Kubernetes binaries and node versions, exact cluster membership, Ready/schedulable nodes, all control-plane components, healthy system
+Pods, kube-proxy, CoreDNS, the selected CNI, and Helm version/API access. 
+
+Temporary DaemonSet Pods run on every node including the control plane and exercise DNS,
+ClusterIP Services and all Pod-to-Pod paths. 
+
+The validation namespace is removed afterward. 
+
+Cluster verification retries up to three times and fails explicitly.
 
 Access the cluster without opening inbound ports:
 
