@@ -152,16 +152,11 @@ key. Existing VMs must match the project tag, VM size, region and Ubuntu image
 family, have password authentication disabled, and use the expected administrator
 and public key when provisioning or connecting.
 
-Changing these files does not resize or reconfigure existing VMs. Previously
-deployed `Standard_D2as_v5` or password-authenticated VMs are rejected. Explicitly
-migrate their size and authentication, or recreate the dedicated lab after
-preserving any data you need. The scripts never silently resize, delete, or
+Changing these files does not resize or reconfigure existing VMs. The scripts never silently resize, delete, or
 replace existing VMs.
 
 Deployment validates SKU, image and quota, creates the infrastructure, polls each
-Custom Script Extension until success/failure/timeout, and then automatically
-connects to every requested VM using Azure Run Command. Reruns do not reset
-kubeadm, change CNI, rotate cluster certificates or implicitly upgrade packages.
+Custom Script Extension until success/failure/timeout, and then automatically connects to every requested VM using Azure Run Command. Reruns do not reset kubeadm, change CNI, rotate cluster certificates or implicitly upgrade packages.
 
 ### Select Cilium or Flannel
 
