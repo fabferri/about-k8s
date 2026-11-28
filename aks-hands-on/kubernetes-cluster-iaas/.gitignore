@@ -1,0 +1,10 @@
+.secret
+.secrets
+.protected/
+.ssh/
+*.pem
+*_rsa
+*_rsa.pub
+*.protected.json
+*.kubeconfig
+__pycache__/

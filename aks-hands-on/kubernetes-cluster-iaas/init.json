@@ -1,0 +1,6 @@
+{
+  "subscriptionName": "Hybrid-PM-Test-2",
+  "resourceGroup": "kube1",
+  "vmSize": "Standard_D2as_v6",
+  "location": "uksouth"
+}
