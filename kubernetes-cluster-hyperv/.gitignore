@@ -1,0 +1,8 @@
+.venv/
+.key/
+__pycache__/
+*.pyc
+*.iso
+*.vhdx
+admin.conf
+known_hosts
